@@ -22,7 +22,7 @@
 
 ## About
 
-I'm a **4th-year Applied Informatics student** at Moscow University named after S. Y. Witte, specializing in **Artificial Intelligence and Data Analysis**.
+I graduated from **Moscow University named after S. Y. Witte** with a degree in **Applied Informatics — Artificial Intelligence and Data Analysis**.
 
 I enjoy exploring machine learning, working with data, and turning experiments into practical applications. My focus is on building projects that combine data processing, model development, evaluation, and usable interfaces.
 
@@ -45,7 +45,7 @@ I enjoy exploring machine learning, working with data, and turning experiments i
 
 **Moscow University named after S. Y. Witte**  
 Applied Informatics — Artificial Intelligence and Data Analysis  
-*Undergraduate student · 4th year*
+*Graduate · Applied Informatics*
 
 ## Featured projects
 
