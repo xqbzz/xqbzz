@@ -22,14 +22,30 @@
 
 ## About
 
-I'm a student focused on **Applied Informatics, Artificial Intelligence and Data Analysis**.
+I'm a **4th-year Applied Informatics student** at Moscow University named after S. Y. Witte, specializing in **Artificial Intelligence and Data Analysis**.
 
-I enjoy exploring machine learning, working with data, and turning experiments into practical applications. My current focus is building projects that combine model development, evaluation, and usable interfaces.
+I enjoy exploring machine learning, working with data, and turning experiments into practical applications. My focus is on building projects that combine data processing, model development, evaluation, and usable interfaces.
 
 - **Main language:** Python
 - **Areas of interest:** Machine Learning, Data Science, Generative AI, Computer Vision
-- **Tools:** Pandas, NumPy, Scikit-learn, PyTorch, SQL, Streamlit
+- **Core tools:** Pandas, NumPy, Scikit-learn, PyTorch, SQL
+- **Frameworks & apps:** FastAPI, Flask, Streamlit
 - **Currently building:** [STEAM//ML](https://github.com/xqbzz/Steam_ML)
+
+## Experience
+
+**Data Analysis Intern** — Moscow University named after S. Y. Witte  
+*2024*
+
+- Worked on machine learning models for student data analysis.
+- Processed and explored data using Pandas and Jupyter Notebook.
+- Visualized key metrics and findings with Matplotlib.
+
+## Education
+
+**Moscow University named after S. Y. Witte**  
+Applied Informatics — Artificial Intelligence and Data Analysis  
+*Undergraduate student · 4th year*
 
 ## Featured projects
 
@@ -49,11 +65,29 @@ I enjoy exploring machine learning, working with data, and turning experiments i
 ![NumPy](https://img.shields.io/badge/NumPy-111827?style=for-the-badge&logo=numpy&logoColor=54D6FF)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-111827?style=for-the-badge&logo=scikitlearn&logoColor=54D6FF)
 ![PyTorch](https://img.shields.io/badge/PyTorch-111827?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-111827?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
 ![SQL](https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=54D6FF)
+![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Flask](https://img.shields.io/badge/Flask-111827?style=for-the-badge&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-111827?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![Docker](https://img.shields.io/badge/Docker-111827?style=for-the-badge&logo=docker&logoColor=2496ED)
 ![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032)
 
 </div>
+
+### Skills
+
+- **Programming:** Python, SQL, HTML, CSS
+- **Data analysis:** Pandas, NumPy, Jupyter Notebook, Matplotlib, Seaborn
+- **Machine learning:** Scikit-learn, classification, regression, model validation, feature engineering
+- **Deep learning & computer vision:** PyTorch, TensorFlow, CNNs, GANs, OpenCV
+- **Backend & tools:** FastAPI, Flask, Streamlit, Docker, Git, GitHub
+
+## Achievements & learning
+
+- Winner of a student data analysis hackathon.
+- Completed the Stanford CS231n Deep Learning course.
+- Built practical projects in machine learning, generative AI, and data analysis.
 
 ## What I care about
 
@@ -68,6 +102,6 @@ I enjoy exploring machine learning, working with data, and turning experiments i
 
 *Explore the repositories, experiments, and things I'm building.*
 
-**[Browse my projects](https://github.com/xqbzz?tab=repositories)**
+**[Browse my projects](https://github.com/xqbzz?tab=repositories)** · **[View my resume](https://xqbzz.github.io/resume/)**
 
 </div>
